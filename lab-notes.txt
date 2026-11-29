@@ -1,0 +1,5 @@
+ScholarHat Pull Request Lab
+
+Topic: GitHub Pull Requests
+Purpose: Practice reviewing and merging code changes.
+Status: In Progress
